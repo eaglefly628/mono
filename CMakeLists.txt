@@ -2713,7 +2713,7 @@ set(mandir "\${datarootdir}/man")
 
 autoheader("config.h" autoheader_vars)
 
-set(SUBDIRS po ${libgc_dir} ${eglib_dir} mono ${ikvm_native_dir} support data runtime scripts man samples web msvc docs)
+set(SUBDIRS po ${libgc_dir} ${eglib_dir} mono ${ikvm_native_dir} support data runtime scripts man web msvc docs)
 
 foreach(dir ${SUBDIRS})
   add_subdirectory(${dir})

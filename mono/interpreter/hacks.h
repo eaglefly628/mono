@@ -15,10 +15,10 @@
 #endif
 
 #ifndef islessgreater
-#   define islessgreater(x, u)                                    \
+#   define islessgreater(x, y)                                    \
     (__extension__                                                \
      ({ __typeof__(x) __x = (x); __typeof__(y) __y = (y);         \
-        !isunordered (__x, __y) && (__x < __y) || (__y < __x); }))
+        !isunordered (__x, __y) && ((__x < __y) || (__y < __x)); }))
 #endif
 
 #ifndef islessequal
@@ -60,7 +60,7 @@
 #endif
 
 #ifndef islessgreater
-#   define islessgreater(x, u) (!isunordered (x, y) && (x < y) || (y < x))
+#   define islessgreater(x, y) (!isunordered (x, y) && ((x < y) || (y < x)))
 #endif
 
 #ifndef islessequal
